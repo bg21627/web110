@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 13</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Assignment 13</h1>
+<p>These are the single-table SELECT statements I wrote in the W3Schools SQL TryIt Editor.</p>
+<ul>
+<li>SELECT * FROM Customers;</li>
+<li>SELECT CustomerID, CustomerName FROM Customers;</li>
+<li>SELECT CustomerName, Address, City, PostalCode FROM Customers WHERE Country = 'UK';</li>
+<li>SELECT ContactName, CustomerName FROM Customers ORDER BY ContactName;</li>
+<li>SELECT COUNT(*) FROM Customers;</li>
+<li>SELECT Country, COUNT(*) FROM Customers GROUP BY Country;</li>
+<li>SELECT Country, COUNT(*) AS Total FROM Customers GROUP BY Country ORDER BY Total DESC, Country ASC;</li>
+<li>SELECT Country, COUNT(*) AS Total FROM Customers GROUP BY Country HAVING COUNT(*) &gt; 10 ORDER BY Total DESC, Country ASC;</li>
+</ul>
+<p>These are the INSERT, UPDATE, and DELETE statements I wrote in the W3Schools SQL TryIt Editor.</p>
+<ul>
+<li>INSERT INTO Shippers (ShipperID, ShipperName, Phone) VALUES (4, 'On Time Delivery', '(503) 555 0123');</li>
+<li>UPDATE Products SET Price = Price + 1;</li>
+<li>UPDATE Products SET Price = Price - 1;</li>
+<li>UPDATE Shippers SET ShipperName = 'On-Time Delivery' WHERE ShipperID = 4;</li>
+<li>DELETE FROM Shippers WHERE ShipperID = 4;</li>
+</ul>
+<p>In this session, I learned that a database stores information in tables made of rows and columns, and SQL is the language used to get information out of it. SELECT pulls data, WHERE filters it, ORDER BY sorts it, and GROUP BY with COUNT lets you add things up, like how many customers are in each country. I also learned that INSERT, UPDATE, and DELETE change the data, and that forgetting a WHERE clause can change every row at once, which is kind of scary. Since I am going into radiology, I will be using databases every day even if I never write SQL. Hospitals keep patient records, exam orders, and images in big database systems, and when I search for a patient by name or date of birth, the system is basically running a SELECT with a WHERE behind the scenes. Knowing this will help me understand why entering patient information correctly matters so much.</p>
+</body>
+</html>
