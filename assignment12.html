@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 12</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 id="name"></h1>
+<p id="date"></p>
+<p>In this session, I learned that JavaScript is what makes a web page do things instead of just sitting there. HTML builds the page and CSS makes it look nice, but JavaScript can change what shows up on the page while it is open. I used document.getElementById and innerHTML to put my name in an empty heading, and I used new Date() to show the current date and time, which changes every time the page loads. Since I am going into radiology, I will not be writing code at work, but a lot of the systems I will use work the same way. When I open a patient's exam, the screen fills in their name, the date, and the time of the scan automatically. Knowing how that works behind the scenes will help me understand why it is so important that the information in the system is correct, since it shows up on everything.</p>
+<script>
+document.getElementById("name").innerHTML = "Glenn Bernales";
+document.getElementById("date").innerHTML = new Date();
+</script>
+</body>
+</html>
