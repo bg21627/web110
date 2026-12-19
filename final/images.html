@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pixels and X-Rays - Raster vs Vector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+<h1>Pixels and X-Rays</h1>
+<p><a href="index.html">Home</a> <a href="images.html">Raster vs Vector</a> <a href="zoom.html">Zoom Test</a></p>
+</div>
+<div class="content">
+<h2>Raster vs Vector</h2>
+<p>There are two main types of images on the web. They can look the same at first, but they are made in totally different ways.</p>
+<p><img class="pixelated" src="pixel-icon.png" alt="Raster circle that looks blocky when it is made bigger"><img src="pixel-icon.svg" alt="Vector circle that stays smooth when it is made bigger"></p>
+<p>Both of these started at only 24 by 24 pixels. The one on the left is a PNG (raster) and you can see the little squares. The one on the right is an SVG (vector) and it still looks smooth.</p>
+<table>
+<tr>
+<th></th>
+<th>Raster</th>
+<th>Vector</th>
+</tr>
+<tr>
+<td>Made of</td>
+<td>Pixels (tiny squares)</td>
+<td>Shapes and math</td>
+</tr>
+<tr>
+<td>File types</td>
+<td>PNG, JPG, GIF</td>
+<td>SVG</td>
+</tr>
+<tr>
+<td>When you zoom in</td>
+<td>Gets blurry or blocky</td>
+<td>Stays sharp</td>
+</tr>
+<tr>
+<td>Good for</td>
+<td>Photos and X-rays</td>
+<td>Logos and icons</td>
+</tr>
+</table>
+<h2>Why This Matters in Radiology</h2>
+<p>X-rays and CT scans are raster images. Each pixel shows how much of the x-ray made it through that part of the body. If the image doesn't have enough pixels, small things like a tiny fracture can get lost, and zooming in won't bring them back. That's a big reason why rad techs try to get a clear image the first time.</p>
+<p>Next, try the <a href="zoom.html">Zoom Test</a>.</p>
+</div>
+</body>
+</html>

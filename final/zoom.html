@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pixels and X-Rays - Zoom Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+<h1>Pixels and X-Rays</h1>
+<p><a href="index.html">Home</a> <a href="images.html">Raster vs Vector</a> <a href="zoom.html">Zoom Test</a></p>
+</div>
+<div class="content">
+<h2>Zoom Test</h2>
+<p>Use the buttons to zoom in on both images and see which one falls apart. The X-Ray button flips the colors. Radiology software has a button like this that inverts an X-ray, because some details are easier to see that way.</p>
+<p>
+<button type="button" onclick="zoom(50)">Zoom In</button>
+<button type="button" onclick="zoom(-50)">Zoom Out</button>
+<button type="button" onclick="xray()">X-Ray</button>
+</p>
+<p id="size">Size: 200px</p>
+<p><img id="raster" class="pixelated" src="pixel-icon.png" alt="Raster circle"><img id="vector" src="pixel-icon.svg" alt="Vector circle"></p>
+<script>
+let size = 200;
+
+function zoom(amount) {
+  size = size + amount;
+  if (size < 100) {
+    size = 100;
+  }
+  if (size > 450) {
+    size = 450;
+  }
+  document.getElementById("raster").style.width = size + "px";
+  document.getElementById("raster").style.height = size + "px";
+  document.getElementById("vector").style.width = size + "px";
+  document.getElementById("vector").style.height = size + "px";
+  document.getElementById("size").innerHTML = "Size: " + size + "px";
+}
+
+function xray() {
+  document.getElementById("raster").classList.toggle("xray");
+  document.getElementById("vector").classList.toggle("xray");
+}
+</script>
+</div>
+</body>
+</html>
